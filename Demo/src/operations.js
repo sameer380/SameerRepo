@@ -1,10 +1,5 @@
 import fetchUserPost from "./postServices";
 
-const fetchPost = () => { 
-  
-    const userPost = fetchUserPost();
-    return userPost
-
-}
+const fetchPost = (page, limit, signal) => fetchUserPost(page, limit, signal);
 
 export default fetchPost
